@@ -275,7 +275,7 @@
       "license": "MIT",
       "repository": "https://github.com/cmsd2/maxima-numerics.git",
       "source": {
-        "ref": "8af7fde84c5d8e41017e4dee82ddabc59086892a",
+        "ref": "5cba5891bbf0aec813e18087a47d1ece88edb215",
         "type": "git",
         "url": "https://github.com/cmsd2/maxima-numerics.git"
       }
